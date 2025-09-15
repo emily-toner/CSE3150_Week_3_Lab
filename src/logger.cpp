@@ -3,7 +3,6 @@
 #include <iostream>
 
 using std::cout, std::string, std::cin, std::endl;
-// ======================= TODOs =======================
 
 void addReading(const string& label, double value,
                 string labels[], double values[],
